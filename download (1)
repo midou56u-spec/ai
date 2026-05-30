@@ -1,0 +1,69 @@
+import { Tool, Category } from './types';
+
+export const categories: Category[] = [
+  { id: 'writing', name: 'الكتابة', icon: 'PenLine', toolCount: 156 },
+  { id: 'design', name: 'التصميم', icon: 'Palette', toolCount: 89 },
+  { id: 'image-gen', name: 'إنشاء الصور', icon: 'Image', toolCount: 120 },
+  { id: 'video', name: 'صناعة الفيديو', icon: 'Video', toolCount: 45 },
+  { id: 'audio', name: 'الصوت', icon: 'Mic2', toolCount: 34 },
+  { id: 'coding', name: 'البرمجة', icon: 'Code', toolCount: 67 },
+  { id: 'marketing', name: 'التسويق', icon: 'Megaphone', toolCount: 92 },
+  { id: 'data', name: 'تحليل البيانات', icon: 'BarChart3', toolCount: 28 },
+  { id: 'productivity', name: 'الإنتاجية', icon: 'Zap', toolCount: 112 },
+  { id: 'web', name: 'إنشاء المواقع', icon: 'Globe', toolCount: 38 },
+  { id: 'education', name: 'التعليم', icon: 'GraduationCap', toolCount: 54 },
+  { id: 'misc', name: 'أدوات متنوعة', icon: 'LayoutGrid', toolCount: 61 },
+];
+
+export const tools: Tool[] = [
+  {
+    id: '1',
+    name: 'ChatGPT',
+    category: 'الكتابة',
+    logo: 'https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg',
+    image: 'https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=800',
+    shortDescription: 'أشهر شات بوت ذكاء اصطناعي في العالم للكتابة والبرمجة والبحث.',
+    description: 'يساعدك ChatGPT في كتابة المحتوى، البرمجة، تلخيص النصوص، وحتى الدردشة اليومية بطريقة طبيعية تماماً.',
+    websiteUrl: 'https://chat.openai.com',
+    pricing: 'Freemium',
+    rating: 4.9,
+    featured: true
+  },
+  {
+    id: '2',
+    name: 'Midjourney',
+    category: 'إنشاء الصور',
+    logo: 'https://upload.wikimedia.org/wikipedia/commons/e/e6/Midjourney_Emblem.png',
+    image: 'https://images.unsplash.com/photo-1684164864643-d711fe5a7a72?auto=format&fit=crop&q=80&w=800',
+    shortDescription: 'أفضل أداة لتحويل النصوص إلى صور فنية مذهلة.',
+    description: 'الأداة رقم 1 المصورة عالمياً لإنشاء صور خيالية وواقعية بدقة متناهية من خلال الأوامر النصية.',
+    websiteUrl: 'https://midjourney.com',
+    pricing: 'Paid',
+    rating: 4.8,
+    featured: true
+  },
+  {
+    id: '3',
+    name: 'Canva Magic',
+    category: 'التصميم',
+    logo: 'https://upload.wikimedia.org/wikipedia/commons/0/02/Canva_logo.svg',
+    image: 'https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&q=80&w=800',
+    shortDescription: 'مجموعة أدوات سحرية داخل كانفا لتسهيل عملية التصميم.',
+    description: 'وفر وقتك مع أدوات كانفا الجديدة التي تدعم الذكاء الاصطناعي لإنشاء تصاميم احترافية في ثواني.',
+    websiteUrl: 'https://canva.com',
+    pricing: 'Freemium',
+    rating: 4.7
+  },
+  {
+    id: '4',
+    name: 'Luma Dream Machine',
+    category: 'صناعة الفيديو',
+    logo: 'https://lumalabs.ai/favicon.ico',
+    image: 'https://images.unsplash.com/photo-1536240478700-b8673f85740e?auto=format&fit=crop&q=80&w=800',
+    shortDescription: 'حول نصوصك أو صورك إلى فيديوهات سينمائية واقعية.',
+    description: 'تجربة ثورية في تحويل الخيال إلى واقع فيديو بدقة عالية وحركة طبيعية.',
+    websiteUrl: 'https://lumalabs.ai',
+    pricing: 'Freemium',
+    rating: 4.6
+  }
+];

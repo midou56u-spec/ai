@@ -1,0 +1,6 @@
+{
+  "name": "AI Community - دليل أدوات الذكاء الاصطناعي",
+  "description": "أكبر تجمع لأدوات الذكاء الاصطناعي في مصر والوطن العربي - روقنا عليك وجمعناهم كلهم في مكان واحد.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
